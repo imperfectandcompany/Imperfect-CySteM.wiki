@@ -1,3 +1,6 @@
+Latest version can be verified here:
+https://imperfectandcompany.sharepoint.com/:w:/r/sites/ImperfectGamers/_layouts/15/Doc.aspx?sourcedoc=%7B5A708F33-BCC4-4FD4-A318-974B8A1B3BCA%7D&file=Support%20Contact%20Form%20Branch%20Flow.docx&action=default&mobileredirect=true&wdsle=0
+
 # Submit a Support Request
 
 ## Introduction
